@@ -1,0 +1,22 @@
+# Swift Package Manager build output
+.build/
+Packages/
+Package.resolved
+*.xcodeproj
+.swiftpm/
+
+# Built app bundle — rebuilt by install.sh
+DynamicNotch.app/
+
+# Xcode user files
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+
+# macOS
+.DS_Store
+._*
+
+# IDEs
+.vscode/
+.idea/
